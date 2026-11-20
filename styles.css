@@ -6,18 +6,30 @@ body {
     margin: 0 auto;
 }
 
+.hero {
+    position: relative;
+}
+
 header {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
     min-height: 200px;
+    margin-top: -200px;
     width: 100%;
     padding: 0 0 10px 0;
     background-color: rgba(0,0,0,0.5);
-    position: fixed;
-    z-index: 1;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     box-shadow: 0 0 40px maroon;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .topnav {
@@ -39,12 +51,6 @@ header {
 .logo-header {
     color: white;
     font-size: 50px;
-}
-
-.hero-image {
-    display: block;
-    width: 100%;
-    height: auto;
 }
 
 .content {
@@ -74,11 +80,54 @@ header {
     text-align: left;
 }
 
+.releases-carousel {
+    position: relative;
+}
+
+.viewport {
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
 .home-releases-item {
     display: flex;
     align-items: center;
-    padding: 20px;
+    box-sizing: border-box;
+    padding: 50px;
     background-color: rgba(125, 33, 22, 0.4);
+    min-width: 100%;
+}
+
+.release-item-artwork {
+    max-width: 400px;
+    box-shadow: 0 0 80px white;
 }
 
 .release-item-info {
@@ -103,10 +152,10 @@ header {
     margin: 10px 0px;
     min-width: 200px;
     min-height: 50px;
-    font-size: 1.5rem;
-    background-color: dimgrey;
+    font-size: 1.3rem;
+    font-weight: bold;
+    background: url("images/marble.jpg");
     box-shadow: inset;
-    color: white;
 }
 
 .link-button:hover {
@@ -144,9 +193,30 @@ header {
     width: 400px;
 }
 
+.member-bio {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.member-bio-header h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.member-bio-header h3 {
+    font-size: 1.75rem;
+    margin-top: 0;
+    color: darkgrey;
+}
+
+.member-bio p {
+    font-size: 1.2rem;
+}
+
 .member-bio-left,
 .member-bio-right {
-    margin: 60px;
+    margin: 0 60px;
 }
 
 .member-photo-right {
@@ -161,10 +231,46 @@ header {
     display: flex;
     flex-direction: column;
     margin: 0 auto;
+    align-items: center;
     text-align: center;
 }
 
+.featured-music img {
+    width: 50%;
+    border: 1px solid white;
+}
+
 /* END Of MUSIC*/
+
+/* GALLERY */
+
+/* END OF GALLERY */
+
+/* CONTACT */
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 30%;
+    border: 2px solid maroon;
+}
+
+#contact-form input {
+    height: 3vh;
+}
+
+#contact-form textarea {
+    height: 20vh;
+}
+
+/* END OF CONTACT */
 
 footer {
     display: flex;

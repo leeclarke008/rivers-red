@@ -5,42 +5,61 @@
     <title>Rivers Red - Home</title>
     <meta charset="utf-8" />
     <link rel="stylesheet" type="text/css" href="./styles.css" />
+    <link rel="icon" type="image/x-icon" href="./images/favicon.png" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script defer src="./script.js"></script>
 </head>
 <body>
-    <header>
-        <h1 class="logo-header">Rivers Red</h1>
-        <nav class="topnav">
-            <a href="./index.html">Home</a>
-            <a href="./the-band.html">The Band</a>
-            <a href="./music.html">Music</a>
-            <a href="./gallery.html">Gallery</a>
-            <a href="./contact.html">Contact</a>
-        </nav>
-    </header>
     <div class="hero">
+        <header>
+            <h1 class="logo-header">Rivers Red</h1>
+            <nav class="topnav">
+                <a href="./index.html">Home</a>
+                <a href="./the-band.html">The Band</a>
+                <a href="./music.html">Music</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+        </header>
         <img class="hero-image" src="images/fuck-annabel.jpg" />
     </div>
     <main class="content">
         <div class="home-section home-releases">
             <h2>Latest Releases</h2>
-            <div class="home-releases-item">
-                <img class="release-item-artwork" src="images/placeholder1.jpg" />
-                <div class="release-item-info">
-                    <h3>Title</h3>
-                    <p>(Coming 2027)</p>
+            <div class="releases-carousel">
+                <button class="prev">&#10094;</button>
+
+                <div class="viewport">
+                    <div class="slides">
+                        <div class="home-releases-item">
+                            <img class="release-item-artwork" src="images/ouym.jpg" />
+                            <div class="release-item-info">
+                                <h3>(Open Up Your) Misery</h3>
+                                <p>Release date: TBC</p>
+                            </div>
+                        </div>
+                        <div class="home-releases-item">
+                            <img class="release-item-artwork" src="images/wedding.jpg" />
+                            <div class="release-item-info">
+                                <h3>Second Coming</h3>
+                                <p>Release date: TBC</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <button class="next">&#10095;</button>
             </div>
-            <button class="link-button">To Music</button>
+            <button type="button" onclick="location.href='./music.html'" class="link-button">To Music</button>
         </div>
         <div class="home-section home-band">
             <h2>Rivers Red</h2>
-            <img class="home-band-shot" src="images/image2.jpg" />
+            <img class="home-band-shot" src="images/young.jpg" />
             <button class="link-button">Meet the band</button>
         </div>
         <div class="home-section home-news">
             <h2>News</h2>
-            <img class="news-panel" src="images/image2.jpg" />
+            <img class="news-panel" src="images/the-gram.png" />
             <button class="link-button">See more on [social]</button>
         </div>
     </main>

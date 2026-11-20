@@ -2,28 +2,36 @@
 
 <html>
 <head>
-    <title>Rivers Red - Home</title>
+    <title>Rivers Red - Contact</title>
     <meta charset="utf-8" />
     <link rel="stylesheet" type="text/css" href="./styles.css" />
+    <link rel="icon" type="image/x-icon" href="./images/favicon.png" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script defer src="./script.js"></script>
 </head>
 <body>
-    <header>
-        <h1 class="logo-header">Rivers Red</h1>
-        <nav class="topnav">
-            <a href="./index.html">Home</a>
-            <a href="./the-band.html">The Band</a>
-            <a href="./music.html">Music</a>
-            <a href="./gallery.html">Gallery</a>
-            <a href="./contact.html">Contact</a>
-        </nav>
-    </header>
     <div class="hero">
+        <header>
+            <h1 class="logo-header">Rivers Red</h1>
+            <nav class="topnav">
+                <a href="./index.html">Home</a>
+                <a href="./the-band.html">The Band</a>
+                <a href="./music.html">Music</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+        </header>
         <img class="hero-image" src="images/fuck-annabel.jpg" />
     </div>
     <main class="content">
         <h1 class="page-heading">Contact</h1>
-
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="3808ed74-b933-4142-8af5-a011cddd85a0">
+            <input type="text" name="name" placeholder="Name (required)" required>
+            <input type="email" name="email" placeholder="Email (required)" required>
+            <textarea name="message" placeholder="Message (required)" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
     </main>
     <footer>
         <div class="footer-content">
