@@ -244,6 +244,25 @@ header {
 
 /* GALLERY */
 
+.gallery {
+    overflow: visible;
+}
+
+.gallery a {
+    position: relative;
+    z-index: 1;
+}
+
+.gallery img {
+    transition: transform 0.15s ease;
+}
+
+.gallery a:hover {
+    z-index: 1000;
+    transform: scale(1.12);
+    border: 2px solid black;
+}
+
 /* END OF GALLERY */
 
 /* CONTACT */

@@ -129,6 +129,8 @@ if ($(".gallery").length) {
         lastRow: "justify"
     });
 }
+
+Fancybox.bind("[data-fancybox='gallery']", {});
     
 
 // CONTACT
