@@ -26,7 +26,39 @@ header {
     box-shadow: 0 0 40px maroon;
 }
 
-.hero-image {
+.header-top {
+    position: relative;
+    top: 25px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.header-socials {
+    display: flex;
+    justify-content: center;
+}
+
+.social-icon img {
+    height: 40px;
+    margin: 0 5px;
+}
+
+.social-icon:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.logo-header {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 50px;
+    margin: 0;
+}
+
+.hero-image img {
     display: block;
     width: 100%;
     height: auto;
@@ -35,7 +67,9 @@ header {
 .topnav {
     display: flex;
     justify-content: space-between;
-    width: 70%;
+    width: 75%;
+    position: relative;
+    top: 25px;
 }
 
 .topnav a {
@@ -48,16 +82,22 @@ header {
     color: maroon;
 }
 
-.logo-header {
-    color: white;
-    font-size: 50px;
+.page-heading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 8rem;
+    margin: 0;
+    color: antiquewhite;
+    text-shadow: 2px 2px black;
 }
 
 .content {
     display: flex;
     flex-direction: column;
     width: 75%;
-    padding: 0px 70px 40px 70px;
+    padding: 70px 70px 40px 70px;
     margin: 0 auto;
     min-height: 800px;
     /*position: relative;
@@ -161,6 +201,7 @@ header {
 .link-button:hover {
     background-color: #4F4F4F;
     color: maroon;
+    cursor: pointer;
 }
 
 /* END OF HOME PAGE STUFF */
@@ -266,6 +307,7 @@ header {
 
 .discpage-details {
     margin-top: 40px;
+    display: flex;
 }
 
 .discpage-img {
@@ -274,7 +316,6 @@ header {
 }
 
 .track-listing {
-    margin-top: -60px;
     padding-left: 30px;
     width: 100%;
 }
@@ -321,10 +362,16 @@ header {
     color: white;
 }
 
+.details-left {
+    height: auto;
+    width: 50%;
+    margin-right: 30px;
+}
+
 .collapsible {
     display: flex;
     align-items: center;
-    width: 50%;
+    width: 100%;
     height: 60px;
     background: url("images/marble.jpg");
     font-size: 1.5rem;
@@ -332,7 +379,7 @@ header {
 }
 
 .active, .collapsible:hover {
-    background-color: #ccc;
+    opacity: 0.7;
 }
 
 .collapsible-text {
@@ -342,11 +389,15 @@ header {
     width: 100%;
 }
 
+.collapsible-symbol {
+    margin-right: 5px;
+    font-size: 2rem;
+}
+
 .table-container {
-    height: auto;
-    width: 50%;
-    background-color: #474747;
-    padding-top: 5px;
+    padding: 5px;
+    background-color: black;
+    display: none;
 }
 
 .collapsible-table {
@@ -364,6 +415,10 @@ header {
     border: 1px solid wheat;
     padding-left: 5px;
     text-wrap: wrap;
+}
+
+.details-right {
+    width: 50%;
 }
 
 /* END OF DISC PAGE */
@@ -440,23 +495,13 @@ footer h3 {
 }
 
 .footer-content {
-    width: 70%;
+    width: 75%;
 }
 
 .footer-top {
     display: flex;
     justify-content: space-between;
     margin-bottom: 20px;
-}
-
-.footer-socials {
-    display: flex;
-    align-content: flex-end;
-}
-
-.social-button {
-    min-width: 150px;
-    height: auto;
 }
 
 .footer-bottom {
@@ -466,9 +511,10 @@ footer h3 {
 
 .bottomnav {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;
     align-items: center;
     width: 30%;
+    gap: 20px;
 }
 
 .bottomnav a {

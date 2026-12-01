@@ -131,10 +131,13 @@ for (i = 0; i < coll.length; i++) {
     coll[i].addEventListener("click", function () {
         this.classList.toggle("active");
         var content = this.nextElementSibling;
+        let symbol = this.querySelector(".collapsible-symbol");
         if (content.style.display === "block") {
             content.style.display = "none";
+            symbol.textContent = "+";
         } else {
             content.style.display = "block";
+            symbol.textContent = "-";
         }
     });
 }
